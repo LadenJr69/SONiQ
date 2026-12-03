@@ -1,0 +1,6 @@
+{
+  "name": "SONiQ",
+  "description": "Feature-rich native Android music player with Media3 playback, 8 player layouts, 5/10-band equalizer, synchronized LRC lyrics, playlists, sleep timer, custom color/image themes, and home screen widgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

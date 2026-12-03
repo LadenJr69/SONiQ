@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">SONiQ</string>
+    <string name="widget_mini_desc">Compact bar with artwork, track title, play/pause, and next</string>
+    <string name="widget_classic_desc">Classic 4x2 card with album art, track info, and full transport controls</string>
+    <string name="widget_simple_desc">Minimal floating pill widget with clean typography and essential controls</string>
+    <string name="widget_circular_desc">Compact circular badge widget with centered artwork and play/pause</string>
+    <string name="widget_vinyl_desc">Turntable vinyl disc widget with album label art and playback controls</string>
+    <string name="widget_stylish_desc">Modern layered editorial widget with rich contrast and transport controls</string>
+    <string name="widget_practical_desc">Full dashboard widget with artwork, status, and quick queue/favorite actions</string>
+</resources>
